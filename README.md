@@ -2,8 +2,8 @@
 
 **An agent that researches 100 SaaS apps and decides which could become a Composio agent toolkit today — with the patterns, the proof, and an honest accuracy check, all on one page.**
 
-🔗 **Live case study:** _<add your GitHub Pages URL here>_
-📄 **The deliverable:** [`index.html`](index.html) — one self-contained page a reviewer understands in ~2 minutes.
+🔗 **Live case study:https://chipper-queijadas-1a10bd.netlify.app/
+
 
 ---
 
@@ -99,7 +99,3 @@ Two real verification loops drove this:
 - **Parser hardening** — spotting the run-on failures and tightening the parser.
 - **Ground truth** — the accuracy check is hand-judged against official docs.
 
----
-
-## Security
-`.env` holds live credentials and is **git-ignored** — keep it that way, and **rotate keys before sharing** the repo. `output/` is safe to publish; it's the evidence behind every row.

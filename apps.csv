@@ -1,0 +1,101 @@
+id,name,category,docs_url,description
+1,Salesforce,CRM,https://www.salesforce.com,"Cloud CRM platform for sales, service, marketing, and customer management"
+2,HubSpot,CRM,https://hubspot.com,"CRM platform with marketing, sales, customer service, and CMS tools"
+3,Pipedrive,CRM,https://pipedrive.com,Sales-focused CRM for pipeline and deal management
+4,Attio,CRM,https://attio.com,Modern collaborative CRM for managing customer relationships
+5,Twenty,CRM,https://twenty.com,Open-source CRM platform for sales and customer management
+6,Podio,CRM,https://podio.com,Customizable work management and CRM platform
+7,Zoho CRM,CRM,https://www.zoho.com/crm,CRM software for sales automation and customer engagement
+8,Close,CRM,https://close.com,Sales CRM designed for inside sales teams
+9,Copper,CRM,https://www.copper.com,Google Workspace-native CRM for relationship management
+10,DealCloud,CRM,https://api.docs.dealcloud.com,Enterprise relationship and deal management platform
+11,Zendesk,Customer Support,https://www.zendesk.com,Customer support and ticketing platform
+12,Intercom,Customer Support,https://www.intercom.com,Customer messaging and support platform with AI capabilities
+13,Freshdesk,Customer Support,https://www.freshworks.com/freshdesk,Helpdesk software for customer service teams
+14,Front,Customer Support,https://front.com,Collaborative customer communication platform
+15,Pylon,Customer Support,https://usepylon.com,Customer support platform for B2B SaaS companies
+16,LiveAgent,Customer Support,https://www.liveagent.com,Helpdesk and live chat software
+17,Plain,Customer Support,https://plain.com,API-first customer support platform
+18,Help Scout,Customer Support,https://www.helpscout.com,Shared inbox and customer support software
+19,Gorgias,Customer Support,https://www.gorgias.com,Customer support platform built for ecommerce brands
+20,Gladly,Customer Support,https://www.gladly.com,Customer service platform focused on personalized support
+21,Slack,Communications,https://slack.com,Business communication platform with channels and workflow automation
+22,Twilio,Communications,https://www.twilio.com,"Cloud communications platform for SMS, Voice, and Video APIs"
+23,Zoho Cliq,Communications,https://www.zoho.com/cliq,Team messaging and collaboration platform
+24,Lark,Communications,https://open.larksuite.com,Enterprise collaboration suite with messaging and productivity tools
+25,Pumble,Communications,https://pumble.com,Team chat and collaboration platform
+26,Discord,Communications,https://discord.com,"Voice, video, and text communication platform"
+27,Telegram,Communications,https://core.telegram.org,Cloud-based messaging platform with bot APIs
+28,WhatsApp Business,Communications,https://developers.facebook.com/docs/whatsapp,Business messaging platform for customer communication
+29,Aircall,Communications,https://aircall.io,Cloud-based business phone system
+30,Vonage,Communications,https://developer.vonage.com,"Communications APIs for messaging, voice, and video"
+31,Google Ads,Marketing,https://developers.google.com/google-ads,Advertising platform for search and display campaigns
+32,Meta Ads,Marketing,https://developers.facebook.com/docs/marketing-apis,Advertising APIs for Facebook and Instagram
+33,LinkedIn Ads,Marketing,https://learn.microsoft.com/linkedin/marketing,Professional advertising platform for LinkedIn
+34,GoHighLevel,Marketing,https://highlevel.stoplight.io,Marketing automation and CRM platform
+35,Mailchimp,Marketing,https://mailchimp.com/developer,Email marketing and audience management platform
+36,Klaviyo,Marketing,https://developers.klaviyo.com,Marketing automation platform for ecommerce
+37,systeme.io,Marketing,https://systeme.io,Funnel builder and online business platform
+38,Pinterest,Marketing,https://developers.pinterest.com,Visual discovery and advertising platform
+39,Threads,Marketing,https://developers.facebook.com/docs/threads,Social networking platform by Meta
+40,SendGrid,Marketing,https://sendgrid.com,Email delivery service with transactional and marketing APIs
+41,Shopify,Ecommerce,https://shopify.dev,Ecommerce platform for online stores and commerce applications
+42,WooCommerce,Ecommerce,https://woocommerce.com/document/woocommerce-rest-api,Open-source ecommerce platform for WordPress
+43,BigCommerce,Ecommerce,https://developer.bigcommerce.com,SaaS ecommerce platform with commerce APIs
+44,Salesforce Commerce Cloud,Ecommerce,https://developer.salesforce.com/docs/commerce,Enterprise ecommerce platform
+45,Magento,Ecommerce,https://developer.adobe.com/commerce,Adobe Commerce platform for online stores
+46,Squarespace,Ecommerce,https://developers.squarespace.com,Website builder with ecommerce capabilities
+47,Ecwid,Ecommerce,https://api-docs.ecwid.com,Ecommerce platform for online selling
+48,Gumroad,Ecommerce,https://gumroad.com/api,Digital product selling platform
+49,Amazon Selling Partner,Ecommerce,https://developer-docs.amazon.com/sp-api,API for Amazon marketplace sellers
+50,fanbasis,Ecommerce,https://fanbasis.com,Creator monetization and digital commerce platform
+51,DataForSEO,Data & SEO,https://docs.dataforseo.com,SEO data APIs for rankings keywords and SERPs
+52,SE Ranking,Data & SEO,https://seranking.com/api,SEO analytics and ranking platform
+53,Ahrefs,Data & SEO,https://ahrefs.com/api,SEO tools for backlinks keywords and site audits
+54,MrScraper,Data & SEO,https://docs.mrscraper.com,Web scraping automation platform
+55,Apify,Data & SEO,https://docs.apify.com,Web scraping and automation platform
+56,Firecrawl,Data & SEO,https://firecrawl.dev,Website crawling and structured data extraction API
+57,Bright Data,Data & SEO,https://brightdata.com,Web data collection and proxy infrastructure
+58,Sherlock,Data & SEO,https://github.com/sherlock-project/sherlock,Open-source username and social profile discovery tool
+59,Waterfall.io,Data & SEO,https://waterfall.io,Company intelligence and contact enrichment platform
+60,Clay,Data & SEO,https://clay.com,Data enrichment and sales automation platform
+61,GitHub,Developer Tools,https://docs.github.com/rest,Code hosting and version control platform
+62,Vercel,Developer Tools,https://vercel.com/docs/rest-api,Frontend deployment and serverless platform
+63,Netlify,Developer Tools,https://docs.netlify.com/api,Web deployment and hosting platform
+64,Cloudflare,Developer Tools,https://developers.cloudflare.com/api,Edge networking security and CDN platform
+65,Supabase,Developer Tools,https://supabase.com/docs,Open-source backend platform with Postgres database
+66,Neo4j,Developer Tools,https://neo4j.com/docs/api,Graph database platform
+67,Snowflake,Developer Tools,https://docs.snowflake.com,Cloud data warehouse and analytics platform
+68,MongoDB Atlas,Developer Tools,https://www.mongodb.com/docs/atlas/api,Managed MongoDB cloud database service
+69,Datadog,Developer Tools,https://docs.datadoghq.com/api,Monitoring and observability platform
+70,Sentry,Developer Tools,https://docs.sentry.io/api,Application error monitoring and performance platform
+71,Notion,Productivity,https://developers.notion.com,Workspace for notes documents and collaboration
+72,Airtable,Productivity,https://airtable.com/developers,Spreadsheet-database hybrid with automation APIs
+73,Linear,Productivity,https://developers.linear.app,Issue tracking and project management platform
+74,Jira,Productivity,https://developer.atlassian.com,Project tracking and agile software development platform
+75,Asana,Productivity,https://developers.asana.com,Work and project management platform
+76,Monday.com,Productivity,https://developer.monday.com,Work operating system for project collaboration
+77,ClickUp,Productivity,https://clickup.com/api,All-in-one productivity and project management platform
+78,Coda,Productivity,https://coda.io/developers,Collaborative documents with automation and APIs
+79,Smartsheet,Productivity,https://smartsheet.com/developers,Enterprise work management platform
+80,Harvest,Productivity,https://help.getharvest.com/api-v2,Time tracking and invoicing platform
+81,Stripe,Finance,https://stripe.com/docs/api,Online payment processing and financial infrastructure platform
+82,Plaid,Finance,https://plaid.com/docs,Financial data connectivity platform
+83,Binance,Finance,https://binance-docs.github.io,Cryptocurrency exchange and trading APIs
+84,Paygent Connect,Finance,https://paygent.com,Payment gateway and transaction processing platform
+85,iPayX,Finance,https://ipayx.ai/docs,AI-powered payment and financial services platform
+86,QuickBooks,Finance,https://developer.intuit.com,Accounting and bookkeeping software
+87,Xero,Finance,https://developer.xero.com,Cloud accounting platform for businesses
+88,Brex,Finance,https://developer.brex.com,Corporate cards and expense management platform
+89,Ramp,Finance,https://docs.ramp.com,Corporate spend management and finance automation platform
+90,PitchBook,Finance,https://pitchbook.com,Private market intelligence and financial research platform
+91,NotebookLM,AI,https://cloud.google.com/gemini,AI-powered research and document understanding platform
+92,Otter AI,AI,https://help.otter.ai,AI meeting transcription and note-taking platform
+93,Fathom,AI,https://fathom.video,AI meeting recording and summarization platform
+94,Consensus,AI,https://consensus.app,AI-powered academic research search engine
+95,Reducto,AI,https://reducto.ai,AI document parsing and structured data extraction
+96,Devin,AI,https://docs.devin.ai,AI software engineering assistant
+97,Higgsfield,AI,https://higgsfield.ai/cli,AI content generation and media creation platform
+98,Mermaid CLI,AI,https://github.com/mermaid-js/mermaid-cli,Command-line tool for generating diagrams from Mermaid syntax
+99,YouTube Transcript,AI,https://transcriptapi.com,API for retrieving YouTube video transcripts
+100,Grain,AI,https://grain.com,AI meeting notes and conversation intelligence platform

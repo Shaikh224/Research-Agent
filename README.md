@@ -1,13 +1,13 @@
-# Composio Toolkit Research — 100 Apps 🧭
+# Composio Toolkit Research 100 Apps 🧭
 
-**An agent that researches 100 SaaS apps and decides which could become a Composio agent toolkit today — with the patterns, the proof, and an honest accuracy check, all on one page.**
+**An agent that researches 100 SaaS apps and decides which could become a Composio agent toolkit today with the patterns, the proof, and an honest accuracy check, all on one page.**
 
-🔗 **Live case study:https://chipper-queijadas-1a10bd.netlify.app/
+Live case study:https://chipper-queijadas-1a10bd.netlify.app/
 
 
 ---
 
-## TL;DR — the headline
+## TL;DR-the headline
 
 For each of 100 apps the agent captured **category · auth method(s) · self-serve vs gated · API surface (REST/GraphQL/webhooks/SDK) · MCP · buildability · blocker · evidence URLs**, then clustered the results.
 
@@ -16,7 +16,7 @@ For each of 100 apps the agent captured **category · auth method(s) · self-ser
 - **The blocker is rarely the API — it's access.** Most apps have a clean REST surface (92/97). What stops a toolkit is *getting credentials* (paid plan / approval / contact-sales), not missing endpoints. GraphQL is rare.
 - **Easy wins vs outreach:** ~59 apps are buildable today with no human in the loop; ~35 need partner/sales/approval first.
 
-> Full numbers, the 100-row matrix, per-category breakdown and blockers live in [`index.html`](index.html).
+> Full numbers, the 100-row matrix, per-category breakdown and blockers live in https://chipper-queijadas-1a10bd.netlify.app/
 
 ---
 
